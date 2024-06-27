@@ -13,7 +13,7 @@ List of repos
 |-
 | [retr_aug_gen](https://github.com/ucKaizen/retr_aug_gen)|| Private|| RAG POC using platform.openai engine or Gemini + VectorDB || Jupyter Notebook 
 |-
-|[mlflow_llm](https://github.com/ucKaizen/mlflow_llm) ||Private|| MLflow training / Hyper tuning || Notebook
+|[mlflow_llm](https://github.com/ucKaizen/mlflow_llm) ||Private|| Training + Github Actions + Deploy to Huggingface || Notebook
 |-
 |[image_gen](https://github.com/ucKaizen/image_gen) || Private|| Using Dreambooth stable diffusion (Higgingface)|| notebook
 |}
