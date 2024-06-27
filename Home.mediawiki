@@ -1,0 +1,19 @@
+List of repos
+
+{| class="wikitable"
+|+ Caption text
+|-
+! Repo !! Status!! Summary !! Tech
+|-
+|[food insight] https://github.com/ucKaizen/finsight ||Private ||App to produce food insights based on various inputs || Python, Beeware, Google Cloud Function, Open AI Dev Platform
+|-
+|[OpenAI Agent design beta] https://github.com/ucKaizen/android_app_dev|| Private || Design and integrate beta agent|| Python + related cloud backend
+|-
+|https://github.com/ucKaizen/openai || Private ||My wrappers for [OpenAI] platform.openai ||
+|-
+| [retr_aug_gen](https://github.com/ucKaizen/retr_aug_gen)|| Private|| RAG POC using platform.openai engine or Gemini + VectorDB || Jupyter Notebook 
+|-
+|[mlflow_llm](https://github.com/ucKaizen/mlflow_llm) ||Private|| MLflow training / Hyper tuning || Notebook
+|-
+|[image_gen](https://github.com/ucKaizen/image_gen) || Private|| Using Dreambooth stable diffusion (Higgingface)|| notebook
+|}
