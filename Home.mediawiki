@@ -16,4 +16,9 @@ List of repos
 |[mlflow_llm](https://github.com/ucKaizen/mlflow_llm) ||Private|| Training + Github Actions + Deploy to Huggingface || Python
 |-
 |[image_gen](https://github.com/ucKaizen/image_gen) || Private|| Using Dreambooth stable diffusion (Higgingface)|| notebook
+|-
+|[custom_models tensorflow](https://github.com/ucKaizen/custom_models_tf|| Private||  Template custom models and different configurations using tensorflow || 
+|-
+|[fastweb](https://github.com/ucKaizen/fastweb|| Private||  FastAPI based website... in progress || 
+
 |}
