@@ -5,7 +5,7 @@ List of repos
 |-
 ! Repo !! Status!! Summary !! Tech
 |-
-|[food insight] https://github.com/ucKaizen/finsight ||Private ||App to produce food insights based on various inputs || Python, Beeware, Google Cloud Function, Open AI Dev Platform
+|[food insight] https://github.com/ucKaizen/finsight ||Private ||Android App to produce food insights based on various inputs || Python, Beeware, Google Cloud Function, Open AI Dev Platform
 |-
 |[OpenAI Agent design beta] https://github.com/ucKaizen/android_app_dev|| Private || Design and integrate beta agent|| Python + related cloud backend
 |-
