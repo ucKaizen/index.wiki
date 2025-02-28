@@ -19,11 +19,5 @@ List of repos
 |-
 |[custom_models tensorflow](https://github.com/ucKaizen/custom_models_tf|| Private||  Template custom models and different configurations using tensorflow || 
 |-
-|[fastweb](https://github.com/ucKaizen/fastweb|| Private||  FastAPI based website... in progress || 
+|[ssai fastweb](https://github.com/ucKaizen/fastweb|| Private||  Server side Add insertion prototype implementation using FastAPI. Trying to interface with Google DAI to stub SSAI and a fake bidder || 
 |}
-
-![image](https://github.com/user-attachments/assets/d2f108f0-9624-4455-a186-bd1ba054f876)
-<img src="https://github.com/user-attachments/assets/d2f108f0-9624-4455-a186-bd1ba054f876" alt="Food Insight" />
-
-![image](https://github.com/user-attachments/assets/83b1f817-b345-4b2f-a4ae-269408cde034)
-<img src="https://github.com/user-attachments/assets/83b1f817-b345-4b2f-a4ae-269408cde034" alt="Food Insight" />
