@@ -1,7 +1,3 @@
-### List of Repositories
-
-Here’s a curated list of my projects, including their status, purpose, and tech stack.
-
 {| class="wikitable"
 |+ My Project Repositories
 |-
