@@ -1,23 +1,24 @@
-{| class="wikitable"
+
+{| 
 |+ My Project Repositories
 |-
 ! Repository !! Status !! Summary !! Technologies
 |-
-| [Food Insight|https://github.com/ucKaizen/finsight] || Private || 🍽️ Android app generating food insights from various inputs || Python, Beeware, Google Cloud Functions, OpenAI
+| [https://github.com/ucKaizen/finsight Food Insight] || Private || 🍽️ Android app generating food insights from various inputs || Python, Beeware, Google Cloud Functions, OpenAI
 |-
-| [OpenAI Agent Design Beta|https://github.com/ucKaizen/android_app_dev] || Private || 🤖 Designing and integrating a beta agent with cloud backend || Python, Cloud Backend
+| [https://github.com/ucKaizen/android_app_dev OpenAI Agent Design Beta] || Private || 🤖 Designing and integrating a beta agent with cloud backend || Python, Cloud Backend
 |-
-| [OpenAI Wrappers|https://github.com/ucKaizen/openai] || Private || 🛠️ Custom wrappers for the OpenAI platform || Python
+| [https://github.com/ucKaizen/openai OpenAI Wrappers] || Private || 🛠️ Custom wrappers for the OpenAI platform || Python
 |-
-| [Retrieval-Augmented Generation|https://github.com/ucKaizen/retr_aug_gen] || Private || 📚 Proof of concept for RAG using OpenAI or Gemini with VectorDB || Jupyter Notebook, OpenAI, Gemini, VectorDB
+| [https://github.com/ucKaizen/retr_aug_gen Retrieval-Augmented Generation] || Private || 📚 Proof of concept for RAG using OpenAI or Gemini with VectorDB || Jupyter Notebook, OpenAI, Gemini, VectorDB
 |-
-| [MLflow LLM|https://github.com/ucKaizen/mlflow_llm] || Private || 🚀 Training, GitHub Actions, and deployment to Hugging Face || Python, MLflow, GitHub Actions, Hugging Face
+| [https://github.com/ucKaizen/mlflow_llm MLflow LLM] || Private || 🚀 Training, GitHub Actions, and deployment to Hugging Face || Python, MLflow, GitHub Actions, Hugging Face
 |-
-| [Image Generation|https://github.com/ucKaizen/image_gen] || Private || 🎨 Dreambooth Stable Diffusion for image generation || Jupyter Notebook, Hugging Face, Stable Diffusion
+| [https://github.com/ucKaizen/image_gen Image Generation] || Private || 🎨 Dreambooth Stable Diffusion for image generation || Jupyter Notebook, Hugging Face, Stable Diffusion
 |-
-| [Custom Models TensorFlow|https://github.com/ucKaizen/custom_models_tf] || Private || 🧠 Templates for custom TensorFlow models and configurations || TensorFlow, Python
+| [https://github.com/ucKaizen/custom_models_tf Custom Models TensorFlow] || Private || 🧠 Templates for custom TensorFlow models and configurations || TensorFlow, Python
 |-
-| [Role Scoring|https://github.com/ucKaizen/role_scoring] || Private || 📊 Matches profiles to descriptions, integrated with GCP Cloud Run || Docker, Kubernetes, FastAPI, GCP
+| [https://github.com/ucKaizen/role_scoring Role Scoring] || Private || 📊 Matches profiles to descriptions, integrated with GCP Cloud Run || Docker, Kubernetes, FastAPI, GCP
 |-
-| [SSAI Fastweb|https://github.com/ucKaizen/ssai_fastweb] || Private || 📺 Server-side ad insertion prototype with FastAPI and Google DAI stub || Python, FastAPI, Google DAI, Cloud Media
+| [https://github.com/ucKaizen/ssai_fastweb SSAI Fastweb] || Private || 📺 Server-side ad insertion prototype with FastAPI and Google DAI stub || Python, FastAPI, Google DAI, Cloud Media
 |}
