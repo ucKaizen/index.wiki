@@ -20,5 +20,7 @@ Here’s a curated list of my projects, including their status, purpose, and tec
 |-
 | [https://github.com/ucKaizen/role_scoring Role Scoring] || Private || 📊 Matches profiles to descriptions, integrated with GCP Cloud Run || Docker, Kubernetes, FastAPI, GCP
 |-
+| [https://github.com/ucKaizen/embedding embedding] || Public || 📺 Simple PCA analysis on Embeddings || Notebook with some Gemini AI API
+|-
 | [https://github.com/ucKaizen/ssai_fastweb SSAI Fastweb] || Private || 📺 Server-side ad insertion prototype with FastAPI and Google DAI stub || Python, FastAPI, Google DAI, Cloud Media
 |}
