@@ -17,9 +17,9 @@ List of repos
 |-
 |[image_gen](https://github.com/ucKaizen/image_gen) || Private|| Using Dreambooth stable diffusion (Higgingface)|| notebook
 |-
-|[custom_models tensorflow](https://github.com/ucKaizen/custom_models_tf|| Private||  Template custom models and different configurations using tensorflow || 
+|[custom_models tensorflow](https://github.com/ucKaizen/custom_models_tf|| Private||  Template custom models and different configurations || tensorflow || 
 |-
-|[role_scoring](https://github.com/ucKaizen/role_scoring|| Private|| Profile matches with a description for various use cases, integrated with GCP Cloud run - Docker, Kubernetes, FastAPI || 
+|[role_scoring](https://github.com/ucKaizen/role_scoring|| Private|| Profile matches with a description for various use cases, integrated with GCP Cloud run  || Docker, Kubernetes, FastAPI||
 |-
-|[ssai fastweb](https://github.com/ucKaizen/ssai_fastweb|| Private||  Server side Add insertion prototype implementation using FastAPI. Trying to interface with Google DAI to stub SSAI and a fake bidder || 
+|[ssai fastweb](https://github.com/ucKaizen/ssai_fastweb|| Private||  Server side Add insertion prototype implementation using FastAPI. Trying to interface with Google DAI to stub SSAI and a fake bidder || Python and various cloud for Media ||
 |}
