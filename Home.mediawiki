@@ -1,25 +1,15 @@
-List of repos
+### List of Repositories
 
-{| class="wikitable"
-|+ Caption text
-|-
-! Repo !! Status!! Summary !! Tech
-|-
-|[food insight] https://github.com/ucKaizen/finsight ||Private ||Android App to produce food insights based on various inputs || Python, Beeware, Google Cloud Function, Open AI Dev Platform
-|-
-|[OpenAI Agent design beta] https://github.com/ucKaizen/android_app_dev|| Private || Design and integrate beta agent|| Python + related cloud backend
-|-
-|https://github.com/ucKaizen/openai || Private ||My wrappers for [OpenAI] platform.openai ||
-|-
-| [retr_aug_gen](https://github.com/ucKaizen/retr_aug_gen)|| Private|| RAG POC using platform.openai engine or Gemini + VectorDB || Jupyter Notebook 
-|-
-|[mlflow_llm](https://github.com/ucKaizen/mlflow_llm) ||Private|| Training + Github Actions + Deploy to Huggingface || Python
-|-
-|[image_gen](https://github.com/ucKaizen/image_gen) || Private|| Using Dreambooth stable diffusion (Higgingface)|| notebook
-|-
-|[custom_models tensorflow](https://github.com/ucKaizen/custom_models_tf|| Private||  Template custom models and different configurations || tensorflow || 
-|-
-|[role_scoring](https://github.com/ucKaizen/role_scoring|| Private|| Profile matches with a description for various use cases, integrated with GCP Cloud run  || Docker, Kubernetes, FastAPI||
-|-
-|[ssai fastweb](https://github.com/ucKaizen/ssai_fastweb|| Private||  Server side Add insertion prototype implementation using FastAPI. Trying to interface with Google DAI to stub SSAI and a fake bidder || Python and various cloud for Media ||
-|}
+Here’s a curated list of my projects, including their status, purpose, and tech stack.
+
+| **Repository**                  | **Status** | **Summary**                                                                 | **Technologies**                              |
+|---------------------------------|------------|-----------------------------------------------------------------------------|-----------------------------------------------|
+| [Food Insight](https://github.com/ucKaizen/finsight) | Private    | 🍽️ Android app generating food insights from various inputs                | Python, Beeware, Google Cloud Functions, OpenAI |
+| [OpenAI Agent Design Beta](https://github.com/ucKaizen/android_app_dev) | Private    | 🤖 Designing and integrating a beta agent with cloud backend               | Python, Cloud Backend                        |
+| [OpenAI Wrappers](https://github.com/ucKaizen/openai) | Private    | 🛠️ Custom wrappers for the OpenAI platform                                 | Python                                       |
+| [Retrieval-Augmented Generation](https://github.com/ucKaizen/retr_aug_gen) | Private    | 📚 Proof of concept for RAG using OpenAI or Gemini with VectorDB          | Jupyter Notebook, OpenAI, Gemini, VectorDB   |
+| [MLflow LLM](https://github.com/ucKaizen/mlflow_llm) | Private    | 🚀 Training, GitHub Actions, and deployment to Hugging Face               | Python, MLflow, GitHub Actions, Hugging Face |
+| [Image Generation](https://github.com/ucKaizen/image_gen) | Private    | 🎨 Dreambooth Stable Diffusion for image generation                       | Jupyter Notebook, Hugging Face, Stable Diffusion |
+| [Custom Models TensorFlow](https://github.com/ucKaizen/custom_models_tf) | Private    | 🧠 Templates for custom TensorFlow models and configurations              | TensorFlow, Python                           |
+| [Role Scoring](https://github.com/ucKaizen/role_scoring) | Private    | 📊 Matches profiles to descriptions, integrated with GCP Cloud Run        | Docker, Kubernetes, FastAPI, GCP             |
+| [SSAI Fastweb](https://github.com/ucKaizen/ssai_fastweb) | Private    | 📺 Server-side ad insertion prototype with FastAPI and Google DAI stub    | Python, FastAPI, Google DAI, Cloud Media     |
