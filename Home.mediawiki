@@ -1,4 +1,4 @@
-
+Here’s a curated list of my projects, including their status, purpose, and tech stack, any interest, please get in touch
 {| 
 |+ My Project Repositories
 |-
