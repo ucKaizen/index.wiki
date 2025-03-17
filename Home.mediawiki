@@ -25,5 +25,7 @@ Here’s a curated list of my projects, purpose, and tech stack, any interest, p
 |-
 | [https://github.com/ucKaizen/embedding embedding] || Private || 📺 Simple PCA analysis on Embeddings || Notebook with some Gemini AI API
 |-
+| [https://github.com/ucKaizen/m2.octotools m2.octotools] || Private || 📊🎨🧠 Usecases using generic agent framework Octotools || Python and many many things!
+|-
 | [https://github.com/ucKaizen/ssai_fastweb SSAI Fastweb] || Private || 📺 Server-side ad insertion prototype with FastAPI and Google DAI stub || Python, FastAPI, Google DAI, Cloud Media
 |}
