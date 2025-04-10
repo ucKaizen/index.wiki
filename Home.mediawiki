@@ -8,7 +8,7 @@ Here’s a curated list of my projects, purpose, and tech stack, any interest, p
 ! Repository !! Status !! Summary !! Technologies
 |-
 
-| [https://github.com/ucKaizen/anomaly_detection] || Public || A cool experiment with anomaly detection || PyOD Gradio and many other
+| [https://github.com/ucKaizen/anomaly_detection Outlier detection] || Public || A cool experiment with anomaly detection || PyOD Gradio and many other
 |-
 | [https://github.com/ucKaizen/finsight Food Insight] || Private || 🍽️ Android app generating food insights from various inputs || Python, Beeware, Google Cloud Functions, OpenAI
 |-
